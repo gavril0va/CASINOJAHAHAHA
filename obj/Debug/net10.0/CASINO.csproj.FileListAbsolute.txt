@@ -1,0 +1,15 @@
+C:\Users\вероника\Documents\CASINO\bin\Debug\net10.0\CASINO.exe
+C:\Users\вероника\Documents\CASINO\bin\Debug\net10.0\CASINO.deps.json
+C:\Users\вероника\Documents\CASINO\bin\Debug\net10.0\CASINO.runtimeconfig.json
+C:\Users\вероника\Documents\CASINO\bin\Debug\net10.0\CASINO.dll
+C:\Users\вероника\Documents\CASINO\bin\Debug\net10.0\CASINO.pdb
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\CASINO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\CASINO.AssemblyInfoInputs.cache
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\CASINO.AssemblyInfo.cs
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\CASINO.csproj.CoreCompileInputs.cache
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\CASINO.sourcelink.json
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\CASINO.dll
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\refint\CASINO.dll
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\CASINO.pdb
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\CASINO.genruntimeconfig.cache
+C:\Users\вероника\Documents\CASINO\obj\Debug\net10.0\ref\CASINO.dll
